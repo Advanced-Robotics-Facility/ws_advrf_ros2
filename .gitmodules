@@ -26,3 +26,6 @@
 	path = src/advrf_ros2_gravity_compensation
 	url = https://github.com/Advanced-Robotics-Facility/advrf_ros2_gravity_compensation.git
 	branch = jazzy_ec/main
+[submodule "src/advrf_ros2_gazebo"]
+	path = src/advrf_ros2_gazebo
+	url = https://github.com/Advanced-Robotics-Facility/advrf_ros2_gazebo.git
