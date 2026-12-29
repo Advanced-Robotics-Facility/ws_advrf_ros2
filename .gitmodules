@@ -26,3 +26,9 @@
 	path = src/advrf_ros2_gravity_compensation
 	url = https://github.com/Advanced-Robotics-Facility/advrf_ros2_gravity_compensation.git
 	branch = jazzy_ec/main
+[submodule "src/advrf_ros2_relax_bringup"]
+	path = src/advrf_ros2_relax_bringup
+	url = https://github.com/Advanced-Robotics-Facility/advrf_ros2_relax_bringup.git
+[submodule "src/advrf_ros2_bench_bringup"]
+	path = src/advrf_ros2_bench_bringup
+	url = https://github.com/Advanced-Robotics-Facility/advrf_ros2_bench_bringup.git
